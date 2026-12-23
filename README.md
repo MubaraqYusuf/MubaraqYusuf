@@ -1,89 +1,28 @@
-<div align="center">
+# Mubaraq Olayiwola Yusuf
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20👋%20I'm%20sunshine_wrlld%20&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
+Full-Stack Web Developer based in Kaunas, Lithuania. I build web applications with React, TypeScript, Laravel, FastAPI and PostgreSQL, and I am studying Information Systems and Cybersecurity at Vilnius University, Kaunas Faculty (BSc in progress, 2024 to 2027).
 
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=console.log(%22Hello%2C+Wrlld!%22);Developer" alt="Typing SVG" />
+## Featured project
 
-</div>
+**[Eneba-style marketplace](https://github.com/MubaraqYusuf/eneba-marketplace)** - [Live site](https://eneba-marketplace-mubaraqyusuf.vercel.app)
 
----
+A game key marketplace built end to end: store, fuzzy search, product pages with competing seller offers, cart, authentication, checkout with instant key delivery, and order history.
 
-## 🧑‍💻 About Me
+- Frontend: React and TypeScript, deployed on Vercel
+- Backend: PHP Laravel API on Railway
+- Database: PostgreSQL on Neon
+- Sign up, checkout and key delivery verified on the live site
 
-```javascript
+## Background
 
-const developer = {
-    name: "sunshine_wrlld",
-    role: "Software Engineers || Web Developer || Mobile Developer",
-    languages: ["PHP", "JavaScript", "Python", "SQL", "Java", "Html", "CSS", "C++", "GitHub"],
-    
-    workingOn: {
-        🔭: "Web applications",
-        🌱: "Advanced cloud architecture and DevOps",
-        👯: "Open source projects that matter",
-        🤔: "The next big thing in tech"
-    },
-    
-    dailyRoutine: [
-        "☕ Coffee",
-        "💻 Code",
-        "🐛 Debug", 
-        "🚀 Deploy",
-        "🔄 Repeat"
-    ]
-};
-```
+- Freelance Web Developer and Tutor (2024 to 2025): 10+ projects delivered, 90% client satisfaction, 10+ learners tutored with 90% completion.
+- IT Hardware Support Technician, Computer Solutions Ltd (2022 to 2024): 15+ devices serviced weekly, 95% repair success, 90% fixed on first attempt.
+- NIIT Professional Diploma in IT, Software Engineering (2023).
 
----
+## Stack
 
-## 🚀 Tech Arsenal
+React, TypeScript, JavaScript, PHP, Laravel, Python, FastAPI, Java, PostgreSQL, MySQL, Docker, Git, Linux
 
-<div align="center">
+## Contact
 
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=js,java,python,css,html,cs,cpp&theme=dark" />
-
-### 🛠️ Tools & Technologies 
-<img src="https://skillicons.dev/icons?i=git,mysql,github,docker,linux&theme=dark" />
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/xampp.svg" width="50"/>
-
-
-
-
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center" >
-    
-![](https://github-readme-stats.vercel.app/api?username=MubaraqYusuf&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&border_color=30A3DC&hide_border=true")
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MubaraqYusuf&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF&border_color=30A3DC&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MubaraqYusuf&theme=tokyonight&background=0D1117&stroke=30A3DC&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&hide_border=true" />
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-    
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mubaraq-y-65149b345?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunshinewrlld@gmail.com)
-
-</div>
-
----
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-
-**✨ "The best error message is the one that never shows up." ✨**
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/mubaraq-y-65149b345) - Kaunas, Lithuania - Open to internships and junior developer roles
