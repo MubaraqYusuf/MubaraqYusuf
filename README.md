@@ -4,7 +4,7 @@
 
 # Mubaraq Yusuf
 
-Full-Stack Web Developer based in Kaunas, Lithuania. I build web applications with React, TypeScript, Laravel, FastAPI and PostgreSQL, and I am studying Information Systems and Cybersecurity at Vilnius University, Kaunas Faculty (BSc in progress, 2024 to 2027).
+Full-Stack Web Developer. I build web applications with React, TypeScript, Laravel, FastAPI and PostgreSQL, and I am currently studying Information Systems and Cybersecurity.
 
 ## Featured project
 
@@ -12,7 +12,7 @@ Full-Stack Web Developer based in Kaunas, Lithuania. I build web applications wi
 
 A game key marketplace built end to end: store, fuzzy search, product pages with competing seller offers, cart, authentication, checkout with instant key delivery, and order history.
 
-- Developer: React and TypeScript, deployed on Vercel
+- Frontend: React and TypeScript, deployed on Vercel
 - Backend: PHP Laravel API on Railway
 - Database: PostgreSQL on Neon
 - Sign up, checkout and key delivery verified on the live site
