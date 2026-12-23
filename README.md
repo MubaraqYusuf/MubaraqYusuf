@@ -1,4 +1,4 @@
-# Mubaraq Olayiwola Yusuf
+# Mubaraq Yusuf
 
 Full-Stack Web Developer based in Kaunas, Lithuania. I build web applications with React, TypeScript, Laravel, FastAPI and PostgreSQL, and I am studying Information Systems and Cybersecurity at Vilnius University, Kaunas Faculty (BSc in progress, 2024 to 2027).
 
