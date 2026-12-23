@@ -41,6 +41,6 @@ React, TypeScript, JavaScript, PHP, Laravel, Python, FastAPI, Java, PostgreSQL, 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mubaraq-y-65149b345) - Kaunas, Lithuania - Open to internships and junior developer roles
+[LinkedIn](https://www.linkedin.com/in/mubaraq-y-65149b345) - Open to internships and junior developer roles
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
