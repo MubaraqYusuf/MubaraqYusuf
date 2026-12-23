@@ -12,7 +12,7 @@ Full-Stack Web Developer based in Kaunas, Lithuania. I build web applications wi
 
 A game key marketplace built end to end: store, fuzzy search, product pages with competing seller offers, cart, authentication, checkout with instant key delivery, and order history.
 
-- Frontend: React and TypeScript, deployed on Vercel
+- Developer: React and TypeScript, deployed on Vercel
 - Backend: PHP Laravel API on Railway
 - Database: PostgreSQL on Neon
 - Sign up, checkout and key delivery verified on the live site
